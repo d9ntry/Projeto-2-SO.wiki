@@ -9,7 +9,7 @@ Bem-vindo à Wiki do repositório do **Grupo Lucases Oliveiras** (Turma 4P). Est
 | Integrante | RA | Frente de Investigação | Métrica Principal |
 | :--- | :--- | :--- | :--- |
 | **Paulo Meneghini de Oliveira Gomes** | 10437402 | Carga e concorrência de processos | Processos simultâneos (unid.) |
-| **Kauã Reis** | — | Subsistema de memória virtual e paginação | Falhas de página maiores (`pgmajfault`/s) |
+| **Kauã Reis** | 10738693 | Subsistema de memória virtual e paginação | Falhas de página maiores (`pgmajfault`/s) |
 | **Lucas Oliveira** | 10736078 | Latência de aplicação em tempo real | Tempo de processamento por tick (ms) |
 | **Pedro Henrique da Silva Lima** | 10744246 | Escalonamento e ociosidade de CPU | Utilização útil de CPU (%) vs. `iowait` (%) |
 | **Pedro Henrique Sanchez de Souza** | 10737795 | Paginação em *swap* e pressão de memória | Volume de *swap* usado (MB) e índice PSI |
