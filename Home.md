@@ -6,13 +6,13 @@ Bem-vindo à Wiki do repositório do **Grupo Lucases Oliveiras** (Turma 4P). Est
 
 ## 1. Integrantes e Frentes de Investigação
 
-| Integrante | Frente de Investigação | Métrica Principal |
-| :--- | :--- | :--- |
-| **Paulo M O Gomes** | Carga e concorrência de processos | Processos simultâneos (unid.) |
-| **Kauã** | Subsistema de memória virtual e paginação | Falhas de página maiores (`pgmajfault`/s) |
-| **Lucas Oliveira** | Latência de aplicação em tempo real | Tempo de processamento por tick (ms) |
-| **Pedro Henrique da Silva Lima** | Escalonamento e ociosidade de CPU | Utilização útil de CPU (%) vs. `iowait` (%) |
-| **Pedro Henrique Sanchez de Souza** | Paginação em *swap* e pressão de memória | Volume de *swap* usado (MB) e índice PSI |
+| Integrante | RA | Frente de Investigação | Métrica Principal |
+| :--- | :--- | :--- | :--- |
+| **Paulo Meneghini de Oliveira Gomes** | 10437402 | Carga e concorrência de processos | Processos simultâneos (unid.) |
+| **Kauã Reis** | — | Subsistema de memória virtual e paginação | Falhas de página maiores (`pgmajfault`/s) |
+| **Lucas Oliveira** | 10736078 | Latência de aplicação em tempo real | Tempo de processamento por tick (ms) |
+| **Pedro Henrique da Silva Lima** | 10744246 | Escalonamento e ociosidade de CPU | Utilização útil de CPU (%) vs. `iowait` (%) |
+| **Pedro Henrique Sanchez de Souza** | 10737795 | Paginação em *swap* e pressão de memória | Volume de *swap* usado (MB) e índice PSI |
 
 ---
 
@@ -42,4 +42,4 @@ Bem-vindo à Wiki do repositório do **Grupo Lucases Oliveiras** (Turma 4P). Est
 
 ## 4. Conclusão Principal
 
-Na política ingênua, ao atingir **12 processos simultâneos** (~624 MB livres esgotados), o servidor entra em *thrashing*: os processos ficam bloqueados em espera de E/S (`iowait` de 88,4%), fazendo a CPU útil parecer livre (< 70%) e enganando o controlador, que continua admitindo carga até o colapso. A política corrigida evita o *swap* por completo (0 MB) e preserva a latência de `0,10 ms` por tick, multiplicando a vazão de partidas concluídas em quase 9x ao custo de acumular pedidos na fila de espera (até 86 pedidos)[cite: 17, 18, 20, 21, 22].
+Na política ingênua, ao atingir **12 processos simultâneos** (~624 MB livres esgotados), o servidor entra em *thrashing*: os processos ficam bloqueados em espera de E/S (`iowait` de 88,4%), fazendo a CPU útil parecer livre (< 70%) e enganando o controlador, que continua admitindo carga até o colapso. A política corrigida evita o *swap* por completo (0 MB) e preserva a latência de `0,10 ms` por tick, multiplicando a vazão de partidas concluídas em quase 9x ao custo de acumular pedidos na fila de espera (até 86 pedidos).
